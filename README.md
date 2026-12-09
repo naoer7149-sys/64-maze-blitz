@@ -23,6 +23,11 @@ and built with int(..., 2); S/E found with str.find).
 
 ## Run
 
+Grading runs the program once per case with only that case mounted:
+it reads `/input/<id>.in` and writes `/output/<id>.out`.
+
+Local sample check (standard-input fallback):
+
 ```sh
 python3 main.py < sample.txt | python3 check_sample.py
 ```
